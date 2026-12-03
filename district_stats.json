@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-02T08:26:07.356090",
+  "timestamp": "2026-12-03T13:03:50.224065",
   "aggregated": {
     "total_students": 892,
-    "total_staff": 325,
+    "total_staff": 326,
     "chromebooks": 993,
     "mac_computers": 632,
     "ipads": 455,
@@ -13,7 +13,7 @@
   },
   "raw": {
     "google": {
-      "staff": 325,
+      "staff": 326,
       "students": 903,
       "chromebooks": 993,
       "error": null
