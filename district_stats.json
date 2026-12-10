@@ -1,31 +1,31 @@
 {
-  "timestamp": "2026-12-08T22:11:15.007053",
+  "timestamp": "2026-12-10T01:15:01.892778",
   "aggregated": {
     "total_students": 891,
-    "total_staff": 328,
-    "chromebooks": 993,
+    "total_staff": 329,
+    "chromebooks": 994,
     "mac_computers": 633,
-    "ipads": 455,
-    "total_devices": 2081,
+    "ipads": 456,
+    "total_devices": 2083,
     "notes": [
       "Student count differs by 11 between eSchool (891) and Google (902)"
     ]
   },
   "raw": {
     "google": {
-      "staff": 328,
+      "staff": 329,
       "students": 902,
-      "chromebooks": 993,
+      "chromebooks": 994,
       "error": null
     },
     "jamf": {
       "macs": 633,
-      "ipads": 455,
+      "ipads": 456,
       "error": null
     },
     "eschool": {
       "students": 891,
-      "staff": 324,
+      "staff": 323,
       "error": null
     }
   }
