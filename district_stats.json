@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-20T15:56:16.074692",
+  "timestamp": "2026-12-21T20:01:25.869878",
   "aggregated": {
     "total_students": 891,
     "total_staff": 329,
-    "chromebooks": 993,
+    "chromebooks": 992,
     "mac_computers": 634,
     "ipads": 458,
-    "total_devices": 2085,
+    "total_devices": 2084,
     "notes": [
       "Student count differs by 11 between eSchool (891) and Google (902)"
     ]
@@ -15,7 +15,7 @@
     "google": {
       "staff": 329,
       "students": 902,
-      "chromebooks": 993,
+      "chromebooks": 992,
       "error": null
     },
     "jamf": {
